@@ -1,0 +1,5 @@
+{
+  "name": "Soccer Kit Hub",
+  "description": "A modern e-commerce platform to browse and order the latest soccer kits. Users can select a kit, provide their details, and an order confirmation is generated.",
+  "requestFramePermissions": []
+}
